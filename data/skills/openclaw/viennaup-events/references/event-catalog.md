@@ -990,6 +990,8 @@ Full generated event catalogue.
 - Description: International Blockchain Day &ndash; The New Money The global financial system is entering a new era. At International Blockchain Day , we explore how stablecoins, crypto assets, CBDCs and tokenization are redefining money, markets and value creation. From policy and infrastructure to real-world adoption, the event connects leaders from finance, technology, regulation and the real economy to shape what comes next. Stream 1 &ndash; Global Developments and Lessons for Europe Discover how international markets are evolving, what regulatory frameworks are emerging, and which global use cases Europe can learn from to stay competitive in digital finance. Stream 2 &ndash; Stablecoins: Powering the Next Financial System Stablecoins are becoming the backbone of on-chain finance. This stream dives into payments, settlement, compliance, infrastructure and the role of stablecoins in the future monetary system. Stream 3 &ndash; Digital Assets as an Investment Class &ndash; The New Money in Motion From tokenization to institutional adoption, explore how digital assets are transforming portfolios, capital markets and investment strategies.
 - Enrichment sources:
   - https://viennaup.flave.world/user/events/international-blockchain-day-the-new-money-stablecoins-crypto-cbdc-and-the-power-of-tokenization/edit
+  - https://daaa.at/upcoming-events/
+  - https://www.daaa.at
 
 ## 44. Corporate Venturing Summit
 
@@ -1036,7 +1038,6 @@ Full generated event catalogue.
 - Description: The&nbsp; Longevity Business Forum &nbsp;is a premier event bringing together global leaders from science, healthcare, technology, and investment to explore how we can extend not just lifespan &mdash; but&nbsp; healthspan . Hosted in Vienna, the forum serves as a meeting point for researchers, entrepreneurs, and policymakers committed to building a thriving longevity ecosystem. Through expert discussions, startup pitches, and an innovation award, the event highlights the latest breakthroughs transforming the way we age.
 - Enrichment sources:
   - https://viennaup.flave.world/user/events/longevity-business-forum/edit
-  - https://longevityhub.at/business-forum/
   - https://longevityhub.at/
 
 ## 46. ClawCon #2 - ViennaUP edition
