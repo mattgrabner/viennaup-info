@@ -4,8 +4,8 @@ This file is generated from `data/events.json`.
 
 ## Snapshot
 
-- Total events: 52
-- Dates covered: 2026-05-15, 2026-05-16, 2026-05-17, 2026-05-18, 2026-05-19, 2026-05-20, 2026-05-21, 2026-05-22
+- Total events: 54
+- Dates covered: 2026-05-15, 2026-05-16, 2026-05-17, 2026-05-18, 2026-05-19, 2026-05-20, 2026-05-21, 2026-05-22, 2027-05-10
 - Formats: Conference, Fair/showcase/tech demo, Hackathon/bootcamp, Matchmaking, Meet-the-experts session, Networking & gathering only, Panel discussion, Pitch competition, Workshop
 - Tracks: Exploration, Founders, Impact, Investment, Tech, WarmUP
 - Target groups: Corporates, Creatives, Ecosystem representatives, Investors, Startups, Talents
@@ -24,3 +24,4 @@ This file is generated from `data/events.json`.
 - 2026-05-20: 12 events
 - 2026-05-21: 13 events
 - 2026-05-22: 6 events
+- 2027-05-10: 2 events

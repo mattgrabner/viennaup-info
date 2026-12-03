@@ -172,42 +172,47 @@ Distinct venues extracted from the generated event catalogue.
 - Event count: 1
 - Coordinates: None
 
-### 35. wexelerate, Praterstrasse 1
+### 35. Vienna City Hall
+
+- Event count: 2
+- Coordinates: None
+
+### 36. wexelerate, Praterstrasse 1
 
 - Event count: 1
 - Coordinates: 48.2131378, 16.3796897 (Praterstraße 1, 1020 Wien, Austria)
 
-### 36. weXelerate, Praterstraße 1, 1020 Vienna
+### 37. weXelerate, Praterstraße 1, 1020 Vienna
 
 - Event count: 1
 - Coordinates: 48.2131378, 16.3796897 (Praterstraße 1, 1020 Wien, Austria)
 
-### 37. Wexelerate, Praterstraße 1, 1020 Vienna
+### 38. Wexelerate, Praterstraße 1, 1020 Vienna
 
 - Event count: 1
 - Coordinates: 48.2131378, 16.3796897 (Praterstraße 1, 1020 Wien, Austria)
 
-### 38. Wien Museum, Karlsplatz 8, 1040 Vienna
+### 39. Wien Museum, Karlsplatz 8, 1040 Vienna
 
 - Event count: 1
 - Coordinates: 48.1993921, 16.3729554 (Karlsplatz 8, 1040 Wien, Austria)
 
-### 39. Wirtschaftskammer Wien, Straße der Wiener Wirtschaft 1, 1020 Vienna, EG (ground floor), Saal 5
+### 40. Wirtschaftskammer Wien, Straße der Wiener Wirtschaft 1, 1020 Vienna, EG (ground floor), Saal 5
 
 - Event count: 1
 - Coordinates: 48.2205229, 16.3927186 (Str. d. Wiener Wirtschaft 1, 1020 Wien, Austria)
 
-### 40. WKO - Wiedner Hauptstr. 63, 1040 Vienna, Austria
+### 41. WKO - Wiedner Hauptstr. 63, 1040 Vienna, Austria
 
 - Event count: 1
 - Coordinates: 48.1899767, 16.3679734 (Wiedner Hauptstraße 63, 1040 Wien, Austria)
 
-### 41. WKÖ Wiedner Hauptstraße 63, 1040 Wien
+### 42. WKÖ Wiedner Hauptstraße 63, 1040 Wien
 
 - Event count: 2
 - Coordinates: 48.1904309, 16.3668939 (Wiedner Hauptstraße 63, 1040 Wien, Austria)
 
-### 42. WKO, Wiedner Hauptstraße 63, 1040, Vienna
+### 43. WKO, Wiedner Hauptstraße 63, 1040, Vienna
 
 - Event count: 1
 - Coordinates: 48.1899767, 16.3679734 (Wiedner Hauptstraße 63, 1040 Wien, Austria)
