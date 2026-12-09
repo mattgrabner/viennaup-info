@@ -1045,6 +1045,7 @@ Full generated event catalogue.
 - Description: The&nbsp; Longevity Business Forum &nbsp;is a premier event bringing together global leaders from science, healthcare, technology, and investment to explore how we can extend not just lifespan &mdash; but&nbsp; healthspan . Hosted in Vienna, the forum serves as a meeting point for researchers, entrepreneurs, and policymakers committed to building a thriving longevity ecosystem. Through expert discussions, startup pitches, and an innovation award, the event highlights the latest breakthroughs transforming the way we age.
 - Enrichment sources:
   - https://viennaup.flave.world/user/events/longevity-business-forum/edit
+  - https://longevityhub.at/business-forum/
   - https://longevityhub.at/
 
 ## 46. ClawCon #2 - ViennaUP edition
