@@ -693,8 +693,8 @@ export default function MapApp({ initialEvents }) {
           <div className={styles.brandWrap}>
             <div className={styles.logo}>V↑</div>
             <div className={styles.brandText}>
-              <h1>ViennaUP Live Map</h1>
-              <p>unofficial map guide to ViennaUp 2026 events</p>
+              <h1>ViennaUP 2027</h1>
+              <p>Unofficial festival map · 10–14 May · WarmUP 7–9 May</p>
             </div>
             <button
               type="button"
@@ -709,6 +709,16 @@ export default function MapApp({ initialEvents }) {
             </button>
           </div>
 
+          <div className={styles.editionNotice}>
+            {events.some((event) => event.listingStatus === "preliminary") ? (
+              <p>Early listings from the organizer’s feed are provisional. Ticket links have not been published. The full programme is expected in February 2027.</p>
+            ) : events.length === 0 && (
+              <p>The full programme is expected in February 2027. No individual listings are published on this map yet.</p>
+            )}
+            <a href="https://viennaup.com/">Official festival information</a>
+            <a href="/archive/2026">2026 archive</a>
+          </div>
+          {events.length > 0 && <>
           <div className={styles.filters}>
             <div className={styles.timeFilter} role="group" aria-label="Time filter">
               <span>When</span>
@@ -821,6 +831,7 @@ export default function MapApp({ initialEvents }) {
           <div className={styles.resultMeta}>
             <strong>{filteredEvents.length}</strong> filtered events across <strong>{groupedByLocation.length}</strong> locations
           </div>
+          </>}
 
           {selectedGroup ? (
             (() => {
@@ -867,7 +878,7 @@ export default function MapApp({ initialEvents }) {
         <section className={styles.sidebarList}>
           <div className={styles.listSection}>
             {orderedEvents.length === 0 ? (
-              <p className={styles.hint}>No events match the current filters.</p>
+              events.length > 0 && <p className={styles.hint}>No events match the current filters.</p>
             ) : (
               <>
                 {userLocation && !selectedGroup ? (

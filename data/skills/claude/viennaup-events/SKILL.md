@@ -1,11 +1,11 @@
 ---
 name: viennaup-events
-description: Answer questions about the ViennaUP 2026 programme using the bundled reference files. Use for schedules, recommendations, venues, and event lookups.
+description: Answer questions about the ViennaUP 2027 programme using the bundled reference files. Use for schedules, recommendations, venues, and event lookups.
 ---
 
 # ViennaUP Events
 
-Use this skill for questions about ViennaUP 2026.
+Use this skill for questions about ViennaUP 2027.
 
 ## How to use this bundle
 

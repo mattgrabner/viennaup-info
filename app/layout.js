@@ -3,7 +3,7 @@ import Script from "next/script";
 import ConsentBanner from "@/components/ConsentBanner";
 
 export const metadata = {
-  title: "ViennaUP Event Map",
+  title: "ViennaUP 2027 Event Map",
   description: "Interactive map of ViennaUP programme events"
 };
 

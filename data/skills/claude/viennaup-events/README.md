@@ -15,7 +15,7 @@ This bundle is generated from the normalized programme data in `data/events.json
 The canonical live integration remains streamable HTTP MCP:
 
 ```
-https://<your-deployment>.vercel.app/api/mcp
+https://www.viennaup.info/api/mcp
 ```
 
 Use a stable production domain here, not a disposable preview deployment URL.

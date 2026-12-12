@@ -40,7 +40,7 @@ const handler = createMcpHandler(
   (server) => {
     server.tool(
       "programme_overview",
-      "High-level overview of the ViennaUP programme: dates, number of events per day, plus the full vocabulary for formats, tracks, target groups, types, admission categories and venues. Use this first to understand the filter values available.",
+      "Check the 2027 edition status before suggesting events. High-level overview of the ViennaUP programme: dates, number of events per day, plus the full vocabulary for formats, tracks, target groups, types, admission categories and venues. Use this first to understand the filter values available.",
       {},
       async () => {
         const events = await loadEvents();
@@ -53,7 +53,7 @@ const handler = createMcpHandler(
       "List ViennaUP events with optional filters. All filters are AND-combined; values inside a single filter (e.g. multiple tracks) are OR-combined unless `matchAllTags` is true.",
       {
         query: z.string().optional().describe("Free text query matched against title, description, organizer, tags and enriched content"),
-        date: z.string().optional().describe("Exact date YYYY-MM-DD (e.g. 2026-05-18)"),
+        date: z.string().optional().describe("Exact date YYYY-MM-DD (e.g. 2027-05-10)"),
         dateFrom: z.string().optional().describe("Inclusive start date YYYY-MM-DD"),
         dateTo: z.string().optional().describe("Inclusive end date YYYY-MM-DD"),
         formats: z.array(z.string()).optional().describe(`Formats like Workshop, Conference, Hackathon/bootcamp, Pitch competition, Panel discussion, Matchmaking, Meet-the-experts session, Fair/showcase/tech demo, Networking & gathering only. ${TAG_ENUM_HINT}`),
@@ -102,7 +102,7 @@ const handler = createMcpHandler(
       "get_event",
       "Return the full details of a single event, looked up by slug or uid.",
       {
-        slug: z.string().optional().describe("Event slug, e.g. startuplive26-viennaup"),
+        slug: z.string().optional().describe("Event slug, as listed by list_events"),
         uid: z.number().int().optional().describe("Numeric event UID")
       },
       async ({ slug, uid }) => {
@@ -120,7 +120,7 @@ const handler = createMcpHandler(
       "events_on_date",
       "List all events happening on a specific date, sorted by start time.",
       {
-        date: z.string().describe("Date in YYYY-MM-DD format, e.g. 2026-05-18"),
+        date: z.string().describe("Date in YYYY-MM-DD format, e.g. 2027-05-10"),
         full: z.boolean().optional().describe("Include full descriptions")
       },
       async ({ date, full = false }) => {

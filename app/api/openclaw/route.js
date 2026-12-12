@@ -9,7 +9,7 @@ export async function GET(request) {
 
   return Response.json({
     name: "viennaup-events-openclaw-api",
-    description: "OpenClaw-friendly HTTP API for the ViennaUP 2026 programme.",
+    description: "OpenClaw-friendly HTTP API for the ViennaUP 2027 programme.",
     baseUrl,
     endpoints: {
       overview: `${baseUrl}/overview`,

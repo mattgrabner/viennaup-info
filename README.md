@@ -220,3 +220,7 @@ MCP at `/api/mcp` remains the canonical live integration.
 
 Map and event data are derived from public ViennaUP sources; see website here: https://viennaup.com/
 This project is not affiliated with ViennaUP. 
+
+## Edition boundaries
+
+The main map, APIs and skill bundles use only current-edition events. The original December 2026 snapshot is preserved unchanged in `data/archive/december-2026-snapshot.json`. The 2026 archive route displays only 2026 records, without ticket links. Two preliminary listings are shown separately in the 2027 view, verified against the organizer’s feed and explicitly labelled without ticket links. The nightly refresh waits until the announced February 2027 publication month, rejects rows outside the 2027 festival window, and preserves the current dataset if the upstream feed has no matching events.

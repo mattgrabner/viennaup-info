@@ -581,3 +581,7 @@
     min-height: clamp(300px, 44svh, 440px);
   }
 }
+
+.editionNotice { margin-block: 0.75rem; font-size: 0.9rem; line-height: 1.5; }
+.editionNotice p { margin: 0 0 0.4rem; }
+.editionNotice a { display: inline-block; margin-right: 1rem; text-decoration: underline; }

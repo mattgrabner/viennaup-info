@@ -1,3 +1,4 @@
+import { programmeStatus } from "@/lib/edition";
 import { NextResponse } from "next/server";
 import { readStoredEvents, scrapeAndStoreEvents } from "@/lib/scraper";
 
@@ -7,9 +8,9 @@ export async function GET(request) {
 
   if (refresh) {
     const result = await scrapeAndStoreEvents();
-    return NextResponse.json({ refreshed: true, ...result });
+    return NextResponse.json(result);
   }
 
   const events = await readStoredEvents();
-  return NextResponse.json({ events });
+  return NextResponse.json({ events, edition: programmeStatus(events) });
 }
